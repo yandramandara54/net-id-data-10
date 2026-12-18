@@ -1,0 +1,28 @@
+{
+  "title": "Can Go Up Can Go Down",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Can Go Up Can Go Down.mp4",
+  "segmentTime": 4,
+  "subtitles": [
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "Can Go Up Can Go Down.Indonesian [Original] (forced).srt",
+      "cues": 36,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Can Go Up Can Go Down.English.srt",
+      "cues": 1412,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T12:58:41Z"
+}
